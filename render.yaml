@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: asbank-gate
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: npm start
+    envVars:
+      - key: VITRIN_API_KEY
+        sync: false
+      - key: AMOUNT
+        value: "145.00"
